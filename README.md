@@ -1,9 +1,9 @@
-# Lean complexity research by Baris Ari
+# Lean complexity research by Baris Ari (Barış Arı)
 
 I maintain the [Lean complexity-theory package](research/p-vs-np/) in this fork of
 [Left to Solve](https://github.com/lefttosolve2/open-math-agents). It includes machine-checked
 proofs that CNF-SAT and 3-SAT belong to NP in the upstream bitstring model. P versus NP and
-the remaining Cook–Levin construction are open. Research attribution: **AI agents by Baris Ari**.
+the remaining Cook–Levin construction are open.
 
 **[Run the CNF-SAT example](research/p-vs-np/QUICKSTART.md)** to test a formula under two
 assignments and apply a theorem to its encoding. You can also browse the
