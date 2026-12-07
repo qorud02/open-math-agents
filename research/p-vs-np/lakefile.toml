@@ -1,0 +1,28 @@
+name = "p_vs_np_research"
+defaultTargets = ["Audit"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Audit"
+roots = [
+  "Audit", "OMAStatements.S_opg_p_vs_np", "BitReduction", "CnfSat",
+  "CnfTo3Cnf", "Control", "DenseRenumbering", "DictionaryConstruction",
+  "DictionaryLookup", "Dimensions", "EndpointWriter", "FinalPinMachine",
+  "FinalPinNumbering", "GuardedEmission", "VerifierFinalPins",
+  "GuardedVerifier", "InitialPinMachine", "InitialPins", "InitialWitness", "LengthGate",
+  "ManyOneReductions", "MultistackCnf", "NPClosure", "NPIntersection",
+  "PackedVerifier", "PairReduction", "PairVerifier", "ParameterMachine",
+  "RawThreeSat", "RestrictProgram", "RowClauseMachine", "RowTransducer", "Scanner",
+  "SharedPinNumbering", "SuffixBits", "TableauRows", "TM2Control", "TM2FiniteAlphabet",
+  "TM2Multistack", "TM2Tableau", "Transducer", "Translation",
+  "Unary", "UnaryBlocks", "UpstreamBridge", "UpstreamR1",
+  "VerifierCnf", "VerifierRowClauses", "VerifierSharedPins", "WitnessNormalForm", "WriterMachine",
+]
