@@ -12,6 +12,14 @@ and [open mathematical obligations](research/p-vs-np/README.md#open-obligations)
 This edition uses the [reviewed research snapshot](https://github.com/barislabs/open-math-agents/tree/06d7fb21df6bd48dd50219c6e101ccfdaea677e4/research/p-vs-np).
 For questions about this package, [open a fork issue](https://github.com/barislabs/open-math-agents/issues).
 
+### Contributions to Google DeepMind’s Formal Conjectures
+
+Alongside this package, I contribute Lean proofs and documentation to Google DeepMind’s
+Formal Conjectures repository. Two merged examples are the
+[chromatic-number characterisation in Erdős problem 835](https://github.com/google-deepmind/formal-conjectures/pull/9184)
+and the [zero-dimensional case of Borsuk’s conjecture](https://github.com/google-deepmind/formal-conjectures/pull/8918).
+[All merged contributions by barislabs](https://github.com/google-deepmind/formal-conjectures/pulls?q=is%3Apr+is%3Amerged+author%3Abarislabs)
+
 ## Upstream Open Math Agents registry
 
 **[lefttosolve.com](https://lefttosolve.com)**: every open math problem we could state exactly, as a Lean 4
