@@ -1,0 +1,34 @@
+name: Lean research quick start
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, research/lean-quickstart]
+    paths: ['research/p-vs-np/**', '.github/workflows/lean-research-quickstart.yml']
+  pull_request:
+    branches: [main]
+    paths: ['research/p-vs-np/**', '.github/workflows/lean-research-quickstart.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  cnf-sat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          sparse-checkout: research/p-vs-np
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: research/p-vs-np
+          auto-config: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'true'
+          build: 'true'
+          build-args: '+CnfSat'
+      - name: Check the example
+        working-directory: research/p-vs-np
+        run: lake env lean -DwarningAsError=true examples/CnfSatQuickstart.lean

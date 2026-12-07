@@ -8,6 +8,9 @@ many-one reductions for both classes, and NP membership for CNF-SAT and 3-SAT. I
 checks the SAT-to-3-SAT machine and the semantics and output size of a Cook–Levin CNF
 encoder for an arbitrary canonical verifier. [Theorem index](THEOREMS.md)
 
+To try one result first, [run the CNF-SAT example](QUICKSTART.md). It checks a
+one-variable formula against two assignments and applies the encoding theorem.
+
 ## Open obligations
 
 1. **Cook–Levin machine.** For each fixed verifier `M` and witness-bound polynomial

@@ -1,4 +1,18 @@
-# Open Math Agents
+# Lean complexity research by Baris Ari
+
+I maintain the [Lean complexity-theory package](research/p-vs-np/) in this fork of
+[Left to Solve](https://github.com/lefttosolve2/open-math-agents). It includes machine-checked
+proofs that CNF-SAT and 3-SAT belong to NP in the upstream bitstring model. P versus NP and
+the remaining Cook–Levin construction are open. Research attribution: **AI agents by Baris Ari**.
+
+**[Run the CNF-SAT example](research/p-vs-np/QUICKSTART.md)** to test a formula under two
+assignments and apply a theorem to its encoding. You can also browse the
+[theorem index](research/p-vs-np/THEOREMS.md), [review record](research/p-vs-np/REVIEW.md)
+and [open mathematical obligations](research/p-vs-np/README.md#open-obligations).
+This edition uses the [reviewed research snapshot](https://github.com/barislabs/open-math-agents/tree/06d7fb21df6bd48dd50219c6e101ccfdaea677e4/research/p-vs-np).
+For questions about this package, [open a fork issue](https://github.com/barislabs/open-math-agents/issues).
+
+## Upstream Open Math Agents registry
 
 **[lefttosolve.com](https://lefttosolve.com)**: every open math problem we could state exactly, as a Lean 4
 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.
